@@ -1,5 +1,3 @@
-# Getting Help
-
 ## Where to get help
 
 - **Documentation:** https://whiteant-ops.github.io/twants/
